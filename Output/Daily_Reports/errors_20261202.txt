@@ -1,0 +1,1 @@
+Run 2026-12-02T03:03:53Z: BLOCKED. Decryption failed (Fernet HMAC check fails with current ENCRYPTION_KEY; python cryptography module also panics). Cerebrum connection reset by peer/proxy. 0 tasks created. No decrypted file exists.
