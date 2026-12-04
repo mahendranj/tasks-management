@@ -1,0 +1,5 @@
+Run 2026-12-04T03:03:39Z
+Status: BLOCKED (decryption failed; Cerebrum unreachable)
+Tasks parsed: 0
+Tasks created: 0
+Decrypted file: none left on disk
